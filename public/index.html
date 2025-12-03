@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>EthioMarket MVP</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>EthioMarket</h1>
+    <p>Order from global stores, pay in ETB.</p>
+  </header>
+
+  <main class="main">
+    <section class="products-section">
+      <h2>Products</h2>
+      <div id="products" class="products-grid"></div>
+    </section>
+
+    <aside class="cart-section">
+      <h2>Cart</h2>
+      <ul id="cart-list"></ul>
+      <p>Total (USD): <span id="cart-total-usd">0.00</span></p>
+      <p>Approx Total (ETB): <span id="cart-total-etb">0.00</span></p>
+
+      <h3>Checkout</h3>
+      <form id="checkout-form">
+        <input type="text" id="name" placeholder="Full name" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <input type="tel" id="phone" placeholder="Phone" required />
+        <button type="submit">Place Order</button>
+      </form>
+
+      <p id="checkout-message" class="message"></p>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
